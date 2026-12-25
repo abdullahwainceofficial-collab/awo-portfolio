@@ -20,7 +20,7 @@
 
 Hello! I'm **Abdullah**, known by the brand alias **AWO** (**اے ڈبلیو او**), a passionate Web Developer and Digital Creator from Pakistan.
 
-I build modern websites, single-file web tools, hosting solutions, and short-form digital content across social platforms.
+I build modern websites, single-file web tools, and short-form digital content across social platforms.
 
 * 🔭 Working on **AWO Digital Projects** & single-file `index.php` / HTML5 tools
 * 💻 Focused on **HTML5, CSS3, JavaScript, PHP & SQLite** with **Day/Night Toggle UI**
@@ -30,19 +30,9 @@ I build modern websites, single-file web tools, hosting solutions, and short-for
 
 ---
 
-## 🏢 My Projects
+## 🌐 Official Website
 
-| Project | Description |
-| :--- | :--- |
-| **AWO Hosting** | Web hosting and domain solutions (`awo-hosting-web.kesug.com`) |
-| **AWO Portfolio** | Official portfolio & showcase (`awo-portfolio-lake.vercel.app`) |
-| **AWO HUB** | Digital downloads platform |
-| **AWO School** | Online education and school management |
-| **AWO Global Marketplace** | Digital marketplace |
-| **AWO Digital Projects** | Web development & single-file tools |
-
-🌐 **Hosting Website:** [https://awo-hosting-web.kesug.com/](https://awo-hosting-web.kesug.com/)  
-💼 **Portfolio Website:** [https://awo-portfolio-lake.vercel.app/](https://awo-portfolio-lake.vercel.app/)
+🧪 **AWO Code Lab:** [https://awo-code-lab.kesug.com/](https://awo-code-lab.kesug.com/)
 
 ---
 
@@ -109,26 +99,14 @@ I build modern websites, single-file web tools, hosting solutions, and short-for
 
 <br>
 
-<a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=yigiwep">
-  <img src="https://img.shields.io/badge/Instagram-Invite_Link-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://mobile.capcutshare.com/sv2/ZSsAtU8v5/">
-  <img src="https://img.shields.io/badge/CapCut-abdullahwaince-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="CapCut Share" />
-</a>
 <a href="https://wa.me/923480752989">
   <img src="https://img.shields.io/badge/WhatsApp-03480752989-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Chat" />
 </a>
-
-<br>
-
 <a href="https://whatsapp.com/channel/0029VbEDrHL35fLx0oXqht1l">
   <img src="https://img.shields.io/badge/WhatsApp-Official_Channel-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Channel" />
 </a>
-<a href="https://awo-portfolio-lake.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-AWO_Portfolio-6E2CF2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AWO Portfolio" />
-</a>
-<a href="https://awo-hosting-web.kesug.com/">
-  <img src="https://img.shields.io/badge/Hosting-AWO_Official_Website-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AWO Official Website" />
+<a href="https://awo-code-lab.kesug.com/">
+  <img src="https://img.shields.io/badge/Website-AWO_Code_Lab-6E2CF2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AWO Code Lab" />
 </a>
 
 </div>
